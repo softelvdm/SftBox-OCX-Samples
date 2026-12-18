@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <SftBoxOCXDir Condition="'$(SftBoxOCXDir)' == ''">$(MSBuildProgramFiles32)\Softelvdm\SftBox OCX 6.0</SftBoxOCXDir>
+  </PropertyGroup>
+</Project>

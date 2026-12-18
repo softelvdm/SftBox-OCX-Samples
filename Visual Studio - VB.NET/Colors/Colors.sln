@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30011.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Colors", "Colors.vbproj", "{D9A6C1DF-74CD-431D-8446-F450A5391396}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D9A6C1DF-74CD-431D-8446-F450A5391396}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9A6C1DF-74CD-431D-8446-F450A5391396}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9A6C1DF-74CD-431D-8446-F450A5391396}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9A6C1DF-74CD-431D-8446-F450A5391396}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
